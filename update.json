@@ -1,13 +1,13 @@
 {
   "minimum":{
-    "versionCode":22,
-    "versionName":"1.2.2",
+    "versionCode":23,
+    "versionName":"1.2.3",
     "downloadUrl":"https://fir.xcxwo.com/vivaiapos",
     "changelog":"1.Improve the functions of the application."
   },
   "latest":{
-    "versionCode":22,
-    "versionName":"1.2.2",
+    "versionCode":23,
+    "versionName":"1.2.3",
     "downloadUrl":"https://fir.xcxwo.com/vivaiapos",
     "changelog":"1.Improve the functions of the application."
   }
